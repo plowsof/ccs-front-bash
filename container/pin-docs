@@ -1,0 +1,4 @@
+# Where the docs give a pinned version: "<name> <file> <regex of its line>", one a line.
+# container/update-pins.sh puts the new version there when <name> moves (an image's name in
+# container/images), and a heads-up in its report when it can't find the old one.
+# stagex-release: the line naming the StageX release (sxYYYY.MM.N) the pins are from.

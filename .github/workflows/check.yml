@@ -4,6 +4,9 @@ on:
   push:
     branches: [master]
   pull_request:
+  # and on the upstream workflow's "update pins" branch: GitHub starts no workflow for a push
+  # made with a workflow's own token, but does for workflow_dispatch
+  workflow_dispatch:
 # A newer commit on the same branch or PR cancels the run it replaces.
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
