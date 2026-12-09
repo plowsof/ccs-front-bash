@@ -7,6 +7,6 @@ ncurses                    stagex/core-ncurses@sha256:75ff2773ec899b83185e6050d9
 jq                         stagex/user-jq@sha256:4148299a2beb46fa5f0494ea456f1968500ca99c7fd96298be766195cf716855
 # the builder (builder.Dockerfile): BuildKit, runc and its library, certificates to fetch the pins
 ca-certificates            stagex/core-ca-certificates@sha256:2e5d0da04413dfbc739f3009fe6616e90e733c463f8495ce6997b02c0832735c
-buildkit                   stagex/user-buildkit@sha256:91bff9810facddaa795fe3173d190b25b1919bd4eb21dc8e81ce4d632161faa7
-runc                       stagex/user-runc@sha256:8bbf5810f80422827c085f653aecbdf3c4f0b673f0c27129e634379177443857
+buildkit                   stagex/user-buildkit@sha256:f333125e6f2ae6abed71900f648d2fcd91e002a680fd6e3479dc4ba41a69ff0d
+runc                       stagex/user-runc@sha256:f8d15b6995211afa78051a458bd0e06cd8aeae9f6aa6898fa99d5f4d5983773a
 libseccomp                 stagex/user-libseccomp@sha256:9982f7c17f9e2fc2ce8730428d5dad091efcffcfaeaecaeec406df68a7d8b881
